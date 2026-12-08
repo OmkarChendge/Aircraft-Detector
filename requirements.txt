@@ -1,4 +1,0 @@
-ultralytics>=8.3.0
-opencv-python>=4.8
-onnx>=1.15
-onnxruntime-gpu>=1.17   # use "onnxruntime" instead if you have no NVIDIA GPU
