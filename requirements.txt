@@ -1,0 +1,9 @@
+ultralytics>=8.0.200
+opencv-python>=4.8
+numpy>=1.24
+requests>=2.31
+pytest>=7.4
+
+# Optional: ONNX export and inference (use "onnxruntime" instead if you have no NVIDIA GPU)
+onnx>=1.15
+onnxruntime-gpu>=1.17

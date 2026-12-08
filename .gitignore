@@ -1,0 +1,27 @@
+# Datasets and run outputs
+data/
+datasets/
+runs/
+results/detect/
+results/survey/
+results/tracking/
+results/predict/
+*.zip
+*.mp4
+*.avi
+
+# Model files: keep only weights/best.pt
+*.pt
+!weights/best.pt
+*.onnx
+*.engine
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+wandb/
