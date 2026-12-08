@@ -1,0 +1,26 @@
+# Data and outputs (too large for git)
+data/
+datasets/
+runs/
+results/**/*.mp4
+results/**/*.avi
+samples/*.mp4
+*.zip
+
+# Model weights (publish best.pt as a GitHub Release instead)
+weights/*.pt
+weights/*.onnx
+weights/*.engine
+yolov8*.pt
+yolo11*.pt
+
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Experiment trackers
+wandb/
