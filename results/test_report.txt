@@ -1,0 +1,35 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: Aircraft-Detector
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.15.1, platformdirs-4.13.5
+collecting ... collected 24 items
+
+tests/test_annotations.py::test_class_aliases PASSED                     [  4%]
+tests/test_annotations.py::test_rectangle_conversion PASSED              [  8%]
+tests/test_annotations.py::test_reversed_points_and_clipping PASSED      [ 12%]
+tests/test_annotations.py::test_degenerate_shapes_skipped PASSED         [ 16%]
+tests/test_geo.py::test_corners_to_bbox PASSED                           [ 20%]
+tests/test_geo.py::test_invalid_coordinate PASSED                        [ 25%]
+tests/test_geo.py::test_bbox_size_is_reasonable PASSED                   [ 29%]
+tests/test_geo.py::test_grid_covers_bbox_without_gaps PASSED             [ 33%]
+tests/test_geo.py::test_esri_params PASSED                               [ 37%]
+tests/test_pipeline_cli.py::test_labelme_to_split_dataset PASSED         [ 41%]
+tests/test_pipeline_cli.py::test_pad_images_script PASSED                [ 45%]
+tests/test_preprocess_and_split.py::test_pad_resize_keeps_aspect_ratio PASSED [ 50%]
+tests/test_preprocess_and_split.py::test_split_is_reproducible_and_complete PASSED [ 54%]
+tests/test_reporting.py::test_count_lists_every_class PASSED             [ 58%]
+tests/test_reporting.py::test_parse_thresholds PASSED                    [ 62%]
+tests/test_reporting.py::test_alerts_only_above_threshold PASSED         [ 66%]
+tests/test_reporting.py::test_write_report PASSED                        [ 70%]
+tests/test_tiling.py::test_small_image_gives_one_tile PASSED             [ 75%]
+tests/test_tiling.py::test_tiles_cover_whole_image PASSED                [ 79%]
+tests/test_tiling.py::test_last_tile_is_flush_with_edge PASSED           [ 83%]
+tests/test_tiling.py::test_invalid_overlap PASSED                        [ 87%]
+tests/test_tiling.py::test_iter_tiles_shapes PASSED                      [ 91%]
+tests/test_tiling.py::test_box_iou_values PASSED                         [ 95%]
+tests/test_tiling.py::test_merge_removes_duplicates_from_overlapping_tiles PASSED [100%]
+
+============================== 24 passed in 0.32s ==============================

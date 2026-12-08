@@ -1,0 +1,7 @@
+# Template. scripts/prepare_dataset.py writes the real data.yaml next to your dataset.
+path: data/aircraft
+train: images/train
+val: images/val
+
+nc: 3
+names: ["Fighter jet", "Aircraft", "Helicopter"]
